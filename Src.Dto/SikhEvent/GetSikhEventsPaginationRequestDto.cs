@@ -2,7 +2,7 @@
 
 public class GetSikhEventsPaginationRequestDto
 {
-    public required int PageNumber { get; init; }
-    public required int PageSize { get; init; }
+    public required int PageNumber { get; init; } = 1;
+    public required int PageSize { get; init; } = 20;
 }
 
