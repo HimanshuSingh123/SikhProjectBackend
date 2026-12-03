@@ -16,13 +16,16 @@ public class SikhEventConfiguration : IEntityTypeConfiguration<SikhEvent>
             .ValueGeneratedNever();
 
         builder.Property(s => s.Title)
-            .HasColumnName("title");
+            .HasColumnName("title")
+            .IsRequired();
 
         builder.Property(s => s.Description)
-            .HasColumnName("description");
+            .HasColumnName("description")
+            .IsRequired();
 
         builder.Property(s => s.Image)
-            .HasColumnName("image");
+            .HasColumnName("image")
+            .IsRequired();
 
         builder.Property(s => s.lat)
             .HasColumnName("lat");
@@ -31,13 +34,16 @@ public class SikhEventConfiguration : IEntityTypeConfiguration<SikhEvent>
             .HasColumnName("lon");
 
         builder.Property(s => s.Location)
-            .HasColumnName("location");
+            .HasColumnName("location")
+            .IsRequired();
 
         builder.Property(s => s.ContactInfo)
-            .HasColumnName("contact_info");
+            .HasColumnName("contact_info")
+            .IsRequired();
 
         builder.Property(s => s.EventDateTime)
-            .HasColumnName("event_date_time");
+            .HasColumnName("event_date_time")
+            .IsRequired();
 
         builder.HasOne(s => s.Submission)
             .WithOne(s => s.SikhEvent)

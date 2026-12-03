@@ -7,6 +7,12 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Features\SikhEvent\NewFolder1\**" />
+    <EmbeddedResource Remove="Features\SikhEvent\NewFolder1\**" />
+    <None Remove="Features\SikhEvent\NewFolder1\**" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Folder Include="Configuration\" />
     <Folder Include="Features\Command\" />
     <Folder Include="Features\Course\NewFolder\" />

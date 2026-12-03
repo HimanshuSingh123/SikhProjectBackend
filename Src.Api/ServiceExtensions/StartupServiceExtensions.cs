@@ -39,7 +39,8 @@ public static class StartupServiceExtensions
         { typeof(IPasswordHasher<User>), typeof(PasswordHasher<User>) },
         { typeof(IMerchItemRepository), typeof(MerchItemRepository) },
         { typeof(ICourseRepository), typeof(CourseRepository) },
-        { typeof(INewsfeedRepository), typeof(NewsfeedRepository) }
+        { typeof(INewsfeedRepository), typeof(NewsfeedRepository) },
+        { typeof(ISikhEventRepository), typeof(SikhEventRepository) }
     };
 
     private static readonly IReadOnlyList<Type> ScopedHelperServices = new Type[]
